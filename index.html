@@ -4,34 +4,34 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Web App Launcher</title>
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-    <div class="container">
-        <h1>My Web Apps</h1>
-<!--
-        <div class="category">
-        <h2>Games</h2>
-        <ul id="gamesList"></ul>
-        </div>
---->
-        <div class="category">
-        <h2>Applications</h2>
-        <ul id="appsList"></ul>
-        </div>
+    <div class="page-wrapper">
+        <header class="site-header">
+            <div class="header-text">
+                <h1>My Web Apps</h1>
+                <p class="subtitle">Small tools, experiments, and mini-games built for the web.</p>
+            </div>
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+                <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            </button>
+        </header>
 
+        <main id="categoriesContainer"></main>
+
+        <footer class="site-footer">
+            <a href="https://github.com/AdrienRenggli/web-apps" target="_blank" rel="noopener noreferrer" class="github-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>View source on GitHub</span>
+            </a>
+        </footer>
     </div>
 
     <script src="js/script.js"></script>
-
-    <footer>
-        <p>👨‍💻 Want to see how it works? 
-            <a href="https://github.com/AdrienRenggli/web-apps" target="_blank">
-                Check out the source code on GitHub.
-            </a>
-        </p>
-    </footer>
 </body>
 </html>
-
